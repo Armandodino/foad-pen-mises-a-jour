@@ -5,7 +5,11 @@ Foad Pen est l'outil d'annotation et de tableau blanc des cours en ligne de la F
 
 ## Installer
 
-Téléchargez **FoadPen_Setup_x.y.z.exe** dans ce dépôt et lancez-le. L'installation se fait sans droits administrateur.
+Téléchargez la dernière version avec ce lien, sur n'importe quel ordinateur Windows :
+
+**https://github.com/Armandodino/foad-pen-mises-a-jour/raw/main/FoadPen_Setup.exe**
+
+Puis lancez le fichier. L'installation se fait sans droits administrateur.
 
 ## Mises à jour automatiques
 
