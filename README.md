@@ -18,4 +18,5 @@ Chaque poste où Foad Pen est installé consulte `version.txt`. Quand une nouvel
 Ce dépôt est alimenté automatiquement à chaque nouvelle version. Ne le passez pas en privé : les postes ne pourraient plus recevoir les mises à jour.
 
 Conception et développement : Armando ANZAN
-© 2026 FOAD – Université Jean Lorougnon Guédé (UJLoG). Tous droits réservés.
+© 2026 Armando ANZAN. Logiciel libre sous licence MIT, conçu pour la FOAD de l'Université Jean Lorougnon Guédé (UJLoG).
+Code source : https://github.com/Armandodino/foad-pen
